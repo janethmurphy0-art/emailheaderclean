@@ -137,9 +137,12 @@
 
     .tools-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+      grid-template-columns: 1fr;
       gap: 2rem;
       margin-top: 3rem;
+      max-width: 900px;
+      margin-left: auto;
+      margin-right: auto;
     }
 
     .tool-card {
@@ -373,35 +376,35 @@
 
   <div class="container">
     <header class="header">
-      <h1><i class="fas fa-rocket"></i> Email Tools Suite</h1>
-      <p>Professional email processing and management tools designed for power users</p>
+      <h1><i class="fas fa-envelope-open-text"></i> Email Header Cleaner</h1>
+      <p>Professional email header cleaning and customization tool</p>
     </header>
 
     <section class="stats-section">
       <div class="stat-card">
-        <div class="stat-value">1</div>
-        <div class="stat-label">Active Tools</div>
+        <div class="stat-value"><i class="fas fa-broom"></i></div>
+        <div class="stat-label">Clean Headers</div>
       </div>
       <div class="stat-card">
-        <div class="stat-value">∞</div>
-        <div class="stat-label">Headers Cleaned</div>
+        <div class="stat-value"><i class="fas fa-shield-alt"></i></div>
+        <div class="stat-label">Privacy First</div>
       </div>
       <div class="stat-card">
-        <div class="stat-value">100%</div>
-        <div class="stat-label">Free & Open Source</div>
+        <div class="stat-value"><i class="fas fa-code"></i></div>
+        <div class="stat-label">Open Source</div>
       </div>
     </section>
 
-    <div class="tools-grid">
+    <div class="tools-grid" style="max-width: 800px; margin: 0 auto;">
       <!-- Email Header Cleaner Tool -->
-      <div class="tool-card" onclick="window.location.href='cleanheaders.html'">
-        <span class="badge">AVAILABLE NOW</span>
+      <div class="tool-card" onclick="window.location.href='cleanheaders.html'" style="cursor: pointer;">
+        <span class="badge">READY TO USE</span>
         <div class="tool-icon">
           <i class="fas fa-envelope-open-text"></i>
         </div>
         <h2 class="tool-title">Email Header Cleaner</h2>
         <p class="tool-description">
-          Clean, modify, and customize email headers with precision. Remove unwanted headers, replace sender information, and prepare emails for forwarding or archiving.
+          Professional tool to clean, modify, and customize email headers with precision. Remove unwanted headers, replace sender information, and prepare emails for forwarding or archiving.
         </p>
         <ul class="tool-features">
           <li><i class="fas fa-check-circle"></i> Remove specific headers instantly</li>
@@ -410,122 +413,19 @@
           <li><i class="fas fa-check-circle"></i> X- headers bulk removal</li>
           <li><i class="fas fa-check-circle"></i> Subject combination mode</li>
           <li><i class="fas fa-check-circle"></i> Download or copy results</li>
+          <li><i class="fas fa-check-circle"></i> Saved settings & preferences</li>
+          <li><i class="fas fa-check-circle"></i> Responsive design for all devices</li>
         </ul>
-        <a href="cleanheaders.html" class="tool-btn">
+        <a href="cleanheaders.html" class="tool-btn" onclick="event.stopPropagation();">
           Launch Tool <i class="fas fa-arrow-right"></i>
         </a>
-      </div>
-
-      <!-- Coming Soon Tool 1 -->
-      <div class="tool-card coming-soon">
-        <span class="coming-soon-badge">Coming Soon</span>
-        <div class="tool-icon">
-          <i class="fas fa-filter"></i>
-        </div>
-        <h2 class="tool-title">Email Filter Builder</h2>
-        <p class="tool-description">
-          Create powerful email filters with an intuitive visual interface. Build complex rules to automatically organize, label, and manage your inbox.
-        </p>
-        <ul class="tool-features">
-          <li><i class="fas fa-check-circle"></i> Visual filter builder</li>
-          <li><i class="fas fa-check-circle"></i> Multiple condition support</li>
-          <li><i class="fas fa-check-circle"></i> Export to various formats</li>
-          <li><i class="fas fa-check-circle"></i> Test filters before applying</li>
-        </ul>
-        <span class="tool-btn">
-          Coming Soon <i class="fas fa-clock"></i>
-        </span>
-      </div>
-
-      <!-- Coming Soon Tool 2 -->
-      <div class="tool-card coming-soon">
-        <span class="coming-soon-badge">Coming Soon</span>
-        <div class="tool-icon">
-          <i class="fas fa-chart-line"></i>
-        </div>
-        <h2 class="tool-title">Email Analytics</h2>
-        <p class="tool-description">
-          Analyze your email patterns and get insights into your communication habits. Visualize sender statistics, response times, and more.
-        </p>
-        <ul class="tool-features">
-          <li><i class="fas fa-check-circle"></i> Interactive dashboards</li>
-          <li><i class="fas fa-check-circle"></i> Sender statistics</li>
-          <li><i class="fas fa-check-circle"></i> Time-based analysis</li>
-          <li><i class="fas fa-check-circle"></i> Export detailed reports</li>
-        </ul>
-        <span class="tool-btn">
-          Coming Soon <i class="fas fa-clock"></i>
-        </span>
-      </div>
-
-      <!-- Coming Soon Tool 3 -->
-      <div class="tool-card coming-soon">
-        <span class="coming-soon-badge">Coming Soon</span>
-        <div class="tool-icon">
-          <i class="fas fa-shield-alt"></i>
-        </div>
-        <h2 class="tool-title">Email Security Checker</h2>
-        <p class="tool-description">
-          Verify email authenticity, check SPF/DKIM/DMARC records, and analyze potential security threats in email headers.
-        </p>
-        <ul class="tool-features">
-          <li><i class="fas fa-check-circle"></i> SPF/DKIM/DMARC validation</li>
-          <li><i class="fas fa-check-circle"></i> Phishing detection</li>
-          <li><i class="fas fa-check-circle"></i> Header analysis</li>
-          <li><i class="fas fa-check-circle"></i> Security score</li>
-        </ul>
-        <span class="tool-btn">
-          Coming Soon <i class="fas fa-clock"></i>
-        </span>
-      </div>
-
-      <!-- Coming Soon Tool 4 -->
-      <div class="tool-card coming-soon">
-        <span class="coming-soon-badge">Coming Soon</span>
-        <div class="tool-icon">
-          <i class="fas fa-code"></i>
-        </div>
-        <h2 class="tool-title">Email Template Builder</h2>
-        <p class="tool-description">
-          Design responsive email templates with a drag-and-drop interface. Create professional emails that look great on any device.
-        </p>
-        <ul class="tool-features">
-          <li><i class="fas fa-check-circle"></i> Drag & drop editor</li>
-          <li><i class="fas fa-check-circle"></i> Responsive design</li>
-          <li><i class="fas fa-check-circle"></i> Pre-built templates</li>
-          <li><i class="fas fa-check-circle"></i> HTML export</li>
-        </ul>
-        <span class="tool-btn">
-          Coming Soon <i class="fas fa-clock"></i>
-        </span>
-      </div>
-
-      <!-- Coming Soon Tool 5 -->
-      <div class="tool-card coming-soon">
-        <span class="coming-soon-badge">Coming Soon</span>
-        <div class="tool-icon">
-          <i class="fas fa-compress-alt"></i>
-        </div>
-        <h2 class="tool-title">Email Compressor</h2>
-        <p class="tool-description">
-          Optimize and compress email files for storage and transmission. Reduce email size while maintaining quality and readability.
-        </p>
-        <ul class="tool-features">
-          <li><i class="fas fa-check-circle"></i> Batch compression</li>
-          <li><i class="fas fa-check-circle"></i> Attachment optimization</li>
-          <li><i class="fas fa-check-circle"></i> Format conversion</li>
-          <li><i class="fas fa-check-circle"></i> Size reduction stats</li>
-        </ul>
-        <span class="tool-btn">
-          Coming Soon <i class="fas fa-clock"></i>
-        </span>
       </div>
     </div>
 
     <footer class="footer">
-      <p>&copy; 2025 Email Tools Suite. Open Source & Free Forever.</p>
+      <p>&copy; 2025 Email Header Cleaner. Open Source & Free Forever.</p>
       <p style="margin-top: 0.5rem;">
-        <a href="https://github.com/yourusername/email-tools" target="_blank">
+        <a href="https://github.com/yourusername/email-header-cleaner" target="_blank">
           <i class="fab fa-github"></i> View on GitHub
         </a>
       </p>
